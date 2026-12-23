@@ -82,6 +82,34 @@ const CHACE: Developer = Developer {
       </a>
     </td>
   </tr>
+    <tr>
+    <td align="center">
+      <a href="https://github.com/Alterion-Software/Alterion-Open-Deck">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alterion-Software&repo=Alterion-Open-Deck&theme=catppuccin_mocha&hide_border=true" width="450" alt="Alterion Open Deck"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Alterion-Software/Alterion-Open-Docs">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alterion-Software&repo=Alterion-Open-Docs&theme=catppuccin_mocha&hide_border=true" width="450" alt="Alterion Open Docs"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Alterion-Software/Alterion-Open-Sheets">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alterion-Software&repo=Alterion-Open-Sheets&theme=catppuccin_mocha&hide_border=true" width="450" alt="Alterion Open Sheets"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Alterion-Software/Alterion-Open-Project">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Alterion-Software&repo=Alterion-Open-Project&theme=catppuccin_mocha&hide_border=true" width="450" alt="Alterion Open Project"/>
+      </a>
+    </td>
+  </tr>
   <tr>
     <td align="center">
        <img src="./assets/symboli_rudolf_summoning_circle.webp" height="130" alt="Symboli Rudolf"/>
