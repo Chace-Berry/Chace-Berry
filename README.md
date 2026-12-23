@@ -41,8 +41,20 @@ const CHACE: Developer = Developer {
 <div align="center">
 
 ## `~/projects`
+<sub><b>@Ayatsuri2D</b> &nbsp;·&nbsp; <a href="https://github.com/Ayatsuri2D">github.com/Ayatsuri2D</a></sub>
 
 <br/>
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/Ayatsuri2D/ayatsuri_2d">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=Ayatsuri2D&repo=ayatsuri_2d&theme=catppuccin_mocha&hide_border=true" width="450" alt="Ayatsuri2D"/>
+      </a>
+    </td>
+  </tr>
+</table>
+<br/><br/>
 
 <sub><b>@Alterion-Software</b> &nbsp;·&nbsp; <a href="https://github.com/Alterion-Software">github.com/Alterion-Software</a></sub>
 
@@ -72,7 +84,7 @@ const CHACE: Developer = Developer {
   </tr>
   <tr>
     <td align="center">
-       <img src="./assets/symboli_rudolf_summoning_circle.webp" height="130" alt="Tokai Teio"/>
+       <img src="./assets/symboli_rudolf_summoning_circle.webp" height="130" alt="Symboli Rudolf"/>
     </td>
   </tr>
 </table>
